@@ -1,1 +1,100 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Photos & Stories</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8f6f2;
+      color: #2c2a29;
+      line-height: 1.6;
+    }
+    header {
+      background: #2f4858;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    header p { opacity: 0.9; font-size: 1.1rem; }
+    main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+    h2 { margin-bottom: 1rem; color: #2f4858; border-bottom: 2px solid #e0dcd3; padding-bottom: 0.4rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .card-body { padding: 1rem; }
+    .card-body h3 { margin-bottom: 0.4rem; font-size: 1.15rem; }
+    .card-body p { font-size: 0.95rem; color: #555; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #777;
+      border-top: 1px solid #e0dcd3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Photos &amp; Stories</h1>
+    <p>A collection of favorite memories, snapshots, and stories.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Featured Stories</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/id/1018/600/400" alt="Mountain landscape" />
+          <div class="card-body">
+            <h3>A Day in the Mountains</h3>
+            <p>Replace this text with your first story. You can edit this anytime right inside GitHub.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1015/600/400" alt="River valley" />
+          <div class="card-body">
+            <h3>By the Water</h3>
+            <p>Replace this text with another favorite memory, trip, or family story.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Photo Gallery</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://picsum.photos/id/1039/600/400" alt="Waterfall" />
+          <div class="card-body"><p>Waterfall Snapshot</p></div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1043/600/400" alt="Forest road" />
+          <div class="card-body"><p>Scenic Drive</p></div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/id/1050/600/400" alt="Coastal view" />
+          <div class="card-body"><p>Coastal Afternoon</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Photos &amp; Stories</p>
+  </footer>
+</body>
+</html>
